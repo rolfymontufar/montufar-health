@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clínica Montufar Health — Atención que gira en torno a ti</title>
+  <meta name="description" content="Clínica Montufar Health — medicina familiar moderna, pediatría, cardiología, diagnóstico y telemedicina bajo un mismo techo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Albert+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== Header / Navigation ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Clínica Montufar Health — inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-text">Montufar<em>Health</em></span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#home">Inicio</a></li>
+          <li><a href="#services">Servicios</a></li>
+          <li><a href="#about">Nosotros</a></li>
+          <li><a href="#doctors">Médicos</a></li>
+          <li><a href="#contact">Contacto</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary nav-cta">Reservar cita</a>
+      </nav>
+
+      <label for="nav-toggle" class="nav-burger" aria-label="Abrir o cerrar el menú">
+        <span></span><span></span><span></span>
+      </label>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> Aceptamos nuevos pacientes</p>
+          <h1>Atención que gira <em>en torno a ti</em>, y no al revés.</h1>
+          <p class="lede">Montufar Health reúne medicina familiar, pediatría, cardiología y diagnósticos en el mismo día bajo un techo moderno y tranquilo — para que toda tu familia esté bien cuidada en un solo lugar.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary btn-lg">Reservar una cita</a>
+            <a href="#services" class="btn btn-ghost btn-lg">Ver servicios</a>
+          </div>
+          <dl class="hero-trust">
+            <div><dt>25+</dt><dd>Años de experiencia</dd></div>
+            <div><dt>40k</dt><dd>Pacientes atendidos</dd></div>
+            <div><dt>4,9★</dt><dd>Valoración de pacientes</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="visual-frame">
+            <div class="visual-photo">
+              <svg viewBox="0 0 200 200" class="visual-illus" role="img">
+                <circle cx="100" cy="100" r="86" fill="#dceafb"/>
+                <path d="M100 46c-22 0-36 15-36 38 0 10 3 19 8 26v18c0 16 12 28 28 28s28-12 28-28v-18c5-7 8-16 8-26 0-23-14-38-36-38z" fill="#f3d7c3"/>
+                <path d="M100 40c-26 0-42 17-40 44 1 9 4 14 4 14s2-22 14-24c8-1 14-6 22-6s14 5 22 6c12 2 14 24 14 24s3-5 4-14c2-27-14-44-40-44z" fill="#15406e"/>
+                <circle cx="84" cy="98" r="4" fill="#15406e"/>
+                <circle cx="116" cy="98" r="4" fill="#15406e"/>
+                <path d="M92 120c5 4 11 4 16 0" stroke="#15406e" stroke-width="3" stroke-linecap="round" fill="none"/>
+                <path d="M40 186c6-30 32-42 60-42s54 12 60 42z" fill="#1660a8"/>
+                <path d="M88 148l12 14 12-14" fill="none" stroke="#eaf2fa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="float-card card-appointment">
+              <span class="float-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="16" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M9 15l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <strong>Próxima cita libre</strong>
+                <span>Hoy · 14:30</span>
+              </div>
+            </div>
+            <div class="float-card card-pulse">
+              <span class="float-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M3 12h4l2.5-6 4 12 2.5-6H21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <strong>Sin cita previa</strong>
+                <span>Lun – Sáb, desde las 8:00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Services ===== -->
+    <section class="section services" id="services">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker">Nuestros servicios</p>
+          <h2>Todo lo que tu familia necesita, <em>en una sola visita</em></h2>
+          <p class="section-sub">Desde revisiones rutinarias hasta derivaciones a especialistas, nuestros equipos integrados mantienen tu atención coordinada — sin trámites interminables ni repetir tu historia una y otra vez.</p>
+        </header>
+
+        <div class="card-grid">
+          <article class="service-card">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M6 3v6a6 6 0 0 0 12 0V3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M12 15v2a4 4 0 0 0 8 0v-1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="20" cy="13" r="2.2" stroke="currentColor" stroke-width="1.8"/></svg>
+            </span>
+            <h3>Medicina General</h3>
+            <p>Revisiones completas, control de enfermedades crónicas y medicina preventiva para adultos de todas las edades.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M5 21c.8-4 3.5-6 7-6s6.2 2 7 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M9 7.5c.8-1 2-1.5 3-1.5s2.2.5 3 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Pediatría</h3>
+            <p>Atención amable y pensada para los niños, desde el cribado neonatal hasta la salud adolescente — en consultas diseñadas para no dar miedo.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 20s-7-4.5-9-9c-1.4-3.2.8-7 4.5-7 2 0 3.5 1 4.5 2.7C13 5 14.5 4 16.5 4 20.2 4 22.4 7.8 21 11c-2 4.5-9 9-9 9z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M7 11h3l1.5-3 2 5 1.5-2.5H17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Cardiología</h3>
+            <p>Electrocardiogramas, pruebas de esfuerzo y consultas de salud cardiovascular con planes de seguimiento rápidos.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M10 3h4M11 3v6.5L5.5 19a2 2 0 0 0 1.8 3h9.4a2 2 0 0 0 1.8-3L13 9.5V3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 16h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Diagnóstico y Laboratorio</h3>
+            <p>Análisis de sangre, imagen médica y cribados con la mayoría de resultados el mismo día — directos a tu móvil.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M17 3l4 4M19 5L8.5 15.5M11 7l6 6M5 21l1-4 2.5-2.5 3 3L9 20l-4 1z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Vacunación</h3>
+            <p>Programas de vacunación contra la gripe, de viaje e infantil — con reserva en línea, sin necesidad de derivación.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="5" width="14" height="12" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M16 10l5-3v10l-5-3" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Telemedicina</h3>
+            <p>Videoconsultas con tu propio médico y recetas enviadas a la farmacia que tú elijas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section about" id="about">
+      <div class="container about-inner">
+        <div class="about-visual" aria-hidden="true">
+          <div class="about-tile tile-a"><span>Fundada en</span><strong>2001</strong></div>
+          <div class="about-tile tile-b">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+          </div>
+          <div class="about-tile tile-c"><strong>98%</strong><span>nos recomendaría</span></div>
+          <div class="about-tile tile-d"><strong>15 min</strong><span>de espera media</span></div>
+        </div>
+
+        <div class="about-copy">
+          <p class="kicker">Sobre Montufar</p>
+          <h2>Una clínica construida sobre la idea radical de que <em>la sanidad debe ser humana</em></h2>
+          <p>Desde 2001 hemos pasado de dos médicos de familia y una sala de espera prestada a una clínica multidisciplinar completa — sin perder la costumbre de conocer a nuestros pacientes por su nombre. Las citas empiezan puntuales, los médicos escuchan de verdad y tu historial te acompaña en todos los departamentos.</p>
+          <ul class="check-list">
+            <li>Citas para el mismo día o el siguiente, en línea o sin cita previa</li>
+            <li>Un único historial clínico compartido entre todos nuestros especialistas</li>
+            <li>Precios transparentes — presupuesto antes de cualquier tratamiento</li>
+            <li>Horario de tarde y sábados para familias que trabajan</li>
+          </ul>
+          <a href="#doctors" class="btn btn-outline">Conoce al equipo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Doctors ===== -->
+    <section class="section doctors" id="doctors">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker">Nuestros médicos</p>
+          <h2>Especialistas que <em>te acompañan</em></h2>
+          <p class="section-sub">Verás al mismo médico en cada visita. Aquí la continuidad no es un extra — es la esencia de todo.</p>
+        </header>
+
+        <div class="card-grid doctor-grid">
+          <article class="doctor-card">
+            <span class="avatar avatar-1" aria-hidden="true">AR</span>
+            <h3>Dr. Ushiel Montufar Mercado</h3>
+            <p class="doctor-role">Medicina de Familia · Directora de la clínica</p>
+            <p class="doctor-bio">20 años en medicina general, especializada en medicina preventiva y salud de la mujer.</p>
+            <span class="doctor-tag">Español · Inglés</span>
+          </article>
+
+          <article class="doctor-card">
+            <span class="avatar avatar-2" aria-hidden="true">JO</span>
+            <h3>Dr. Hurleey Montufar Mercado</h3>
+            <p class="doctor-role">Cardiología</p>
+            <p class="doctor-bio">Cardiólogo especializado en hipertensión y rehabilitación tras eventos cardíacos.</p>
+            <span class="doctor-tag">Español · Francés</span>
+          </article>
+
+          <article class="doctor-card">
+            <span class="avatar avatar-3" aria-hidden="true">LC</span>
+            <h3>Dra. Dhanny Montufar Mercado</h3>
+            <p class="doctor-role">Pediatría</p>
+            <p class="doctor-bio">Sus pequeños pacientes la adoran por su cajón de pegatinas; los padres confían en ella por su minuciosidad.</p>
+            <span class="doctor-tag">Español · Mandarín</span>
+          </article>
+
+          <article class="doctor-card">
+            <span class="avatar avatar-4" aria-hidden="true">MH</span>
+            <h3>Dr. Marcus Hale</h3>
+            <p class="doctor-role">Diagnóstico y Medicina Interna</p>
+            <p class="doctor-bio">Dirige nuestro laboratorio de resultados en el día — la razón por la que la mayoría llegan antes de que salgas del aparcamiento.</p>
+            <span class="doctor-tag">Español · Alemán</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Testimonials ===== -->
+    <section class="section testimonials" aria-label="Testimonios de pacientes">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker">Historias de pacientes</p>
+          <h2>No te quedes solo con <em>nuestra palabra</em></h2>
+        </header>
+
+        <div class="quote-grid">
+          <figure class="quote-card">
+            <blockquote>«Reservé a las 9 de la mañana, me atendieron a las 11 y tenía mis análisis a las 4. No sabía que la sanidad podía funcionar así.»</blockquote>
+            <figcaption><strong>Sofía M.</strong><span>Paciente desde 2019</span></figcaption>
+          </figure>
+          <figure class="quote-card quote-feature">
+            <blockquote>«La Dra. Chen ha cuidado de mis tres hijos. Se acuerda de todo — hasta del nombre de nuestro perro. Ese tipo de atención no se puede fingir.»</blockquote>
+            <figcaption><strong>Daniel y Priya K.</strong><span>Familia paciente desde 2015</span></figcaption>
+          </figure>
+          <figure class="quote-card">
+            <blockquote>«Después de mi susto cardíaco, el Dr. Okafor me llamó personalmente cada semana durante un mes. No iré a ningún otro sitio.»</blockquote>
+            <figcaption><strong>Jorge T.</strong><span>Paciente de cardiología</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact / Appointment ===== -->
+    <section class="section contact" id="contact">
+      <div class="container contact-inner">
+        <div class="contact-info">
+          <p class="kicker kicker-light">Visítanos</p>
+          <h2>Reserva tu <em>cita</em></h2>
+          <p>Solicita un horario abajo, o simplemente llama — una persona de verdad responde en menos de un minuto.</p>
+
+          <address class="info-list">
+            <div class="info-item">
+              <span class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-5.8 7-11a7 7 0 1 0-14 0c0 5.2 7 11 7 11z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg>
+              </span>
+              <div><strong>Dirección</strong><span>Avenida Meridian 142, Distrito Riverside</span></div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              </span>
+              <div><strong>Teléfono</strong><span><a href="tel:+15550172890">+1 (555) 017-2890</a></span></div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M3 8l9 6 9-6" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              </span>
+              <div><strong>Correo</strong><span><a href="mailto:hola@montufarhealth.clinic">hola@montufarhealth.clinic</a></span></div>
+            </div>
+          </address>
+
+          <table class="hours-table">
+            <caption>Horario de apertura</caption>
+            <tbody>
+              <tr><th scope="row">Lun – Vie</th><td>8:00 – 20:00</td></tr>
+              <tr><th scope="row">Sábado</th><td>9:00 – 16:00</td></tr>
+              <tr><th scope="row">Domingo</th><td>Solo urgencias</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+          <h3>Solicita una cita</h3>
+          <div class="form-row">
+            <div class="field">
+              <label for="f-name">Nombre completo</label>
+              <input type="text" id="f-name" name="name" placeholder="Juana Pérez" required>
+            </div>
+            <div class="field">
+              <label for="f-phone">Teléfono</label>
+              <input type="tel" id="f-phone" name="phone" placeholder="(555) 000-0000">
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-email">Correo electrónico</label>
+            <input type="email" id="f-email" name="email" placeholder="juana@ejemplo.com" required>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="f-dept">Departamento</label>
+              <select id="f-dept" name="department" required>
+                <option value="" selected disabled>Elige…</option>
+                <option>Medicina General</option>
+                <option>Pediatría</option>
+                <option>Cardiología</option>
+                <option>Diagnóstico y Laboratorio</option>
+                <option>Vacunación</option>
+                <option>Telemedicina</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-date">Fecha preferida</label>
+              <input type="date" id="f-date" name="date">
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-msg">¿Algo que debamos saber?</label>
+            <textarea id="f-msg" name="message" rows="4" placeholder="Síntomas, preguntas, necesidades de accesibilidad…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-block">Enviar solicitud</button>
+          <p class="form-note">Te confirmaremos por teléfono o correo en menos de una hora laborable.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand brand-light" aria-label="Clínica Montufar Health — volver arriba">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg>
+          </span>
+          <span class="brand-text">Montufar<em>Health</em></span>
+        </a>
+        <p>Atención médica moderna y humana para toda la familia — desde 2001.</p>
+      </div>
+      <nav class="footer-col" aria-label="Pie de página — clínica">
+        <h4>Clínica</h4>
+        <ul>
+          <li><a href="#services">Servicios</a></li>
+          <li><a href="#about">Nosotros</a></li>
+          <li><a href="#doctors">Nuestros médicos</a></li>
+          <li><a href="#contact">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h4>Horario</h4>
+        <ul>
+          <li>Lun – Vie · 8:00 – 20:00</li>
+          <li>Sábado · 9:00 – 16:00</li>
+          <li>Domingo · Solo urgencias</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="tel:+51930186986">+1 (555) 017-2890</a></li>
+          <li><a href="mailto:hola@montufarhealth.clinic">hola@montufarhealth.clinic</a></li>
+          <li>Avenida Meridian 142</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Clínica Montufar Health. Todos los derechos reservados.</p>
+      <p>Si se trata de una emergencia, llama al <strong>911</strong>.</p>
+    </div>
+  </footer>
+
+  <!-- ===== WhatsApp floating button ===== -->
+  <a href="https://wa.me/51930186986?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20una%20cita%20en%20la%20Cl%C3%ADnica%20Montufar%20Health."
+     class="whatsapp-fab" target="_blank" rel="noopener"
+     aria-label="Contactar con la clínica por WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path fill="currentColor" d="M16 2.7C8.7 2.7 2.8 8.6 2.8 15.9c0 2.6.8 5 2.1 7.1L2.7 29.3l6.5-2.1c2 1.1 4.3 1.7 6.8 1.7 7.3 0 13.2-5.9 13.2-13.2S23.3 2.7 16 2.7zm0 24c-2.2 0-4.3-.6-6.1-1.7l-.4-.3-3.9 1.3 1.3-3.8-.3-.4a10.7 10.7 0 0 1-1.7-5.9C4.9 9.8 9.9 4.9 16 4.9s11.1 5 11.1 11.1S22.1 26.7 16 26.7zm6.1-8.2c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.7 5.9 5.2.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.6-.4z"/>
+    </svg>
+    <span class="whatsapp-label">¿Hablamos?</span>
+  </a>
+
+</body>
+</html>
